@@ -1,0 +1,14 @@
+D:\programs\BusStop\bin\Release\net10.0\BusStop.exe
+D:\programs\BusStop\bin\Release\net10.0\BusStop.deps.json
+D:\programs\BusStop\bin\Release\net10.0\BusStop.runtimeconfig.json
+D:\programs\BusStop\bin\Release\net10.0\BusStop.dll
+D:\programs\BusStop\bin\Release\net10.0\BusStop.pdb
+D:\programs\BusStop\obj\Release\net10.0\BusStop.GeneratedMSBuildEditorConfig.editorconfig
+D:\programs\BusStop\obj\Release\net10.0\BusStop.AssemblyInfoInputs.cache
+D:\programs\BusStop\obj\Release\net10.0\BusStop.AssemblyInfo.cs
+D:\programs\BusStop\obj\Release\net10.0\BusStop.csproj.CoreCompileInputs.cache
+D:\programs\BusStop\obj\Release\net10.0\BusStop.dll
+D:\programs\BusStop\obj\Release\net10.0\refint\BusStop.dll
+D:\programs\BusStop\obj\Release\net10.0\BusStop.pdb
+D:\programs\BusStop\obj\Release\net10.0\BusStop.genruntimeconfig.cache
+D:\programs\BusStop\obj\Release\net10.0\ref\BusStop.dll
